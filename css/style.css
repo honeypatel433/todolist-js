@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #465ca5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(100, 45, 45, 0.1);
+    width: 300px;
+}
+
+#new-task {
+    width: 65%;
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #465ca5;
+    border-radius: 4px;
+    outline: none;
+}
+
+#add-task {
+    padding: 10px;
+    border: 1px solid #465ca5;
+    border-radius: 4px;
+    background-color: #465ca5;
+    color: white;
+    cursor: pointer;
+    width: 20%;
+}
+
+#task-list {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    width: 95%;
+    align-items: center;
+    border: 1px solid #77d8a8;
+    background-color: rgb(174, 224, 207);
+    border-radius: 4px;
+    outline: none;
+}
+
+li button {
+    background-color: #465ca5;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
