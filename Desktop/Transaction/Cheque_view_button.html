@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheque View</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #8f8f8f;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+
+        .main {
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .cheque {
+            width: 90%;
+            max-width: 750px;
+            height: 420px;
+            background: #fff;
+            border: 2px solid #000;
+            padding: 30px;
+            position: relative;
+        }
+
+        .date {
+            text-align: right;
+            letter-spacing: 3px;
+            font-size: 14px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .name {
+            font-size: 13px;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .amount-words {
+            font-size: 12px;
+            margin-bottom: 25px;
+            font-weight: bold;
+           margin-left: 33px;
+        }
+
+        .amount {
+            position: absolute;
+            right: 40px;
+            top: 120px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .center-text {
+            text-align: center;
+            margin-top: 80px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+
+        @media (max-width: 768px) {
+            .cheque {
+                height: 380px;
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 425px) {
+            .cheque {
+                height: 320px;
+                padding: 15px;
+            }
+
+            .date {
+                letter-spacing: 5px;
+                font-size: 12px;
+            }
+
+            .amount {
+                top: 100px;
+                right: 20px;
+                font-size: 12px;
+            }
+
+            .center-text {
+                margin-top: 60px;
+                font-size: 12px;
+            }
+
+           
+        }
+
+        @media (max-width: 375px) {
+            .cheque {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 320px) {
+            .cheque {
+                height: 270px;
+            }
+
+            .date {
+                letter-spacing: 3px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="cheque">
+
+            <div class="date">2 8 0 1 2 0 2 5</div>
+
+            <div class="name">Common Sales</div>
+
+            <div class="amount-words">TEN THOUSAND ONLY.</div>
+
+            <div class="amount">10000.00</div>
+
+            <div class="center-text">A/C Pay</div>
+
+        </div>
+    </div>
+
+   
+
+</body>
+
+</html>
